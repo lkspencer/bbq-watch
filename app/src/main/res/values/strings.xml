@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BBQ Watch</string>
+    <string name="channel_name">Smoker monitoring</string>
+    <string name="alarm_channel_name">Temperature alarms</string>
+    <string name="status_listening">Listening for gauges…</string>
+    <string name="complication_left">Smoker left gauge</string>
+    <string name="complication_right">Smoker right gauge</string>
+    <string name="complication_both">Both smoker gauges</string>
+</resources>
